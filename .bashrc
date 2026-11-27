@@ -31,11 +31,7 @@ alias stmux="tmux source-file ~/.tmux.conf"
 alias gps="git push"
 alias gpl="git pull"
 alias gcm='git commit -m'
-
 source "$HOME/.local/share/bash-completion/completions/git"
-export GPG_TTY="$(tty)"
-export SSH_AUTH_SOCK=$(gpgconf --list-dirs agent-ssh-socket)
-gpgconf --launch gpg-agent
 
 # brew installations autocomplete
 for script in /opt/homebrew/etc/profile.d/bash_completion.sh/*.sh; do
