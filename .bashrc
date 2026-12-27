@@ -20,6 +20,7 @@ alias ba="bus arrivals"
 alias ca="codex-auth"
 
 alias ebashrc="vi ~/.bashrc"
+alias ebashrclocal="vi ~/.bashrc.local"
 alias sbashrc="source ~/.bashrc"
 alias ealacritty="vi ~/.config/alacritty/alacritty.toml"
 alias salacritty="alacritty msg config reload"
