@@ -26,7 +26,6 @@ alias salacritty="alacritty msg config reload"
 alias etmux="vi ~/.tmux.conf"
 alias stmux="tmux source-file ~/.tmux.conf"
 
-
 # git
 alias gps="git push"
 alias gpl="git pull"
