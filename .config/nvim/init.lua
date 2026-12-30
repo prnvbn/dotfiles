@@ -34,7 +34,10 @@ vim.pack.add({
   "https://github.com/kylechui/nvim-surround",
 }, { confirm = false })
 
-require("oil").setup({ columns = {} })
+-- Show an expandable tree in the netrw sidebar.
+vim.g.netrw_liststyle = 3
+vim.g.netrw_banner = 0
+require("oil").setup({ default_file_explorer = false, columns = {} })
 require("fzf-lua").setup({ winopts = { preview = { default = "builtin" } } })
 require("gitsigns").setup({
   on_attach = function(bufnr)
@@ -55,7 +58,8 @@ local map = vim.keymap.set
 map("i", "jk", "<Esc>", { desc = "Exit insert mode" })
 map("n", "<leader>w", "<cmd>write<CR>", { desc = "Save file" })
 map("n", "<leader>q", "<cmd>quit<CR>", { desc = "Quit window" })
-map("n", "<leader>e", "<cmd>Oil<CR>", { desc = "Browse files" })
+map("n", "<leader>e", "<cmd>25Lexplore<CR>", { desc = "Toggle file tree" })
+map("n", "<D-b>", "<cmd>25Lexplore<CR>", { desc = "Toggle file tree" })
 map("n", "-", "<cmd>Oil<CR>", { desc = "Open parent directory" })
 map("n", "<leader>ff", "<cmd>FzfLua files<CR>", { desc = "Find files" })
 map("n", "<leader>fg", "<cmd>FzfLua live_grep<CR>", { desc = "Search text in files" })
